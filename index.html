@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210b1c">
+  <meta name="description" content="Una carta especial, hecha con cariño.">
+
+  <title>Una carta para ti ✨</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+  <div id="floating-hearts" aria-hidden="true"></div>
+
+  <!-- MÚSICA -->
+  <button class="music-button" id="musicButton" type="button" aria-label="Reproducir música">
+    <span class="music-icon">♫</span>
+    <span id="musicLabel">Activar música</span>
+  </button>
+
+<audio
+  id="backgroundMusic"
+  src="assets/musica/Eres tú.mp3"
+  loop
+  preload="auto">
+</audio>
+
+  <main class="page">
+
+    <!-- INTRODUCCIÓN Y SOBRE -->
+    <section class="intro" id="intro">
+
+      <p class="eyebrow">UN PEQUEÑO DETALLE PARA ALGUIEN ESPECIAL PARA MI</p>
+
+      <h1>Para Bluni <span>♡</span></h1>
+
+      <p class="intro-text">
+        Hay cosas que merecen decirse de una manera bonita...
+      </p>
+
+      <button class="envelope-wrap" id="openEnvelope" type="button" aria-label="Abrir la carta">
+
+        <span class="envelope-shadow"></span>
+
+        <span class="envelope">
+
+          <span class="envelope-back"></span>
+
+          <span class="letter-preview">
+            <span class="preview-title">Para Bluni</span>
+            <span class="preview-heart">♥</span>
+          </span>
+
+          <span class="envelope-flap"></span>
+          <span class="envelope-front"></span>
+          <span class="wax-seal">♥</span>
+
+        </span>
+
+      </button>
+
+      <p class="tap-hint">
+        Toca el sobre para abrir tu sorpresa <span>✉</span>
+      </p>
+
+    </section>
+
+    <!-- CARTA -->
+    <section class="letter hidden" id="letter" aria-live="polite">
+
+      <div class="letter-heading">
+        <p class="eyebrow">CON MUCHO CARIÑO</p>
+        <h2>Una carta para ti</h2>
+        <p class="subheading">
+          Porque hay personas que hacen más bonito el mundo.
+        </p>
+      </div>
+
+      <!-- MENSAJES -->
+      <article class="message-card">
+
+        <span class="corner corner-tl">✧</span>
+        <span class="corner corner-tr">✧</span>
+
+        <p class="handwritten">Quiero que sepas...</p>
+
+        <p class="message" id="messageText">
+          Me encanta tu forma de ser, tu manera de ver el mundo y esa magia tan especial que llevas dentro.
+        </p>
+
+        <span class="corner corner-bl">✧</span>
+        <span class="corner corner-br">✧</span>
+
+      </article>
+
+      <p class="highlight-line">
+        Eres una persona <span>extraordinaria</span>.
+      </p>
+
+      <!-- NAVEGACIÓN DE MENSAJES -->
+      <div class="navigation">
+
+        <button class="secondary-button" id="prevMessage" type="button" disabled>
+          ← Anterior
+        </button>
+
+        <span class="progress" id="messageProgress">1 / 6</span>
+
+        <button class="primary-button" id="nextMessage" type="button">
+          Siguiente ✨
+        </button>
+
+      </div>
+
+      <!-- GALERÍA DE RECUERDOS -->
+      <section class="memories">
+
+        <div class="section-title">
+          <span class="tiny-star">✦</span>
+          <h3>Una pequeña galeria de ti</h3>
+          <span class="tiny-star">✦</span>
+        </div>
+
+        <p class="section-description">
+          Cada fotografía tuya guarda un pedacito de magia.
+        </p>
+
+        <label class="upload-button" for="photoInput">
+          ＋ Agregar fotografías
+        </label>
+
+        <input id="photoInput" type="file" accept="image/*" multiple hidden>
+
+        <div class="photo-grid" id="photoGrid">
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (1).jpeg" alt="Nuestro recuerdo">
+            <figcaption class="photo-caption">
+              Un recuerdo especial ❤️
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (2).jpg" alt="Un momento especial">
+            <figcaption class="photo-caption">
+              Tan hermosa por dentro como por fuera ❤️
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (3).png" alt="Un recuerdo bonito">
+            <figcaption class="photo-caption">
+              La chica más linda con el corazón más bonito 💖
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (4).jpeg" alt="Un momento especial">
+            <figcaption class="photo-caption">
+              Tu mirada tiene algo mágico e inolvidable ✨
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (5).jpeg" alt="Un momento especial">
+            <figcaption class="photo-caption">
+              Tienes una belleza que enamora sin esfuerzo 💗
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (6).png" alt="Un momento especial">
+            <figcaption class="photo-caption">
+              No hay momento en que no te veas radiante 👑
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (7).png" alt="Un momento especial">
+            <figcaption class="photo-caption">
+              Cada detalle tuyo es simplemente precioso 🌸
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img src="assets/fotos/Bluni (8).jpeg" alt="Un momento especial">
+            <figcaption class="photo-caption">
+              Simplemente bella 🌸
+            </figcaption>
+          </figure>
+
+        </div>
+
+      </section>
+
+      <!-- CIERRE -->
+      <section class="closing">
+
+        <div class="divider">
+          <span>✧</span>
+        </div>
+
+        <p class="closing-script">
+          Nunca olvides lo especial que eres.
+        </p>
+
+        <p class="closing-note">
+          Con cariño, para alguien que merece cosas bonitas.
+        </p>
+
+        <div class="big-heart">♥</div>
+
+        <button class="restart-button" id="restartButton" type="button">
+          Volver a ver la sorpresa ↻
+        </button>
+
+      </section>
+
+    </section>
+
+    <footer>
+      Hecho con <span>♥</span> y un poquito de magia.
+    </footer>
+
+  </main>
+
+
+<!-- VISOR DE FOTOGRAFÍAS -->
+<div class="image-modal" id="imageModal">
+
+  <button class="close-modal" id="closeModal" type="button" aria-label="Cerrar">
+    &times;
+  </button>
+
+  <img id="expandedImage" src="" alt="Fotografía ampliada">
+
+  <p id="expandedCaption" class="expanded-caption"></p>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
